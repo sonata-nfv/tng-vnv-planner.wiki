@@ -27,3 +27,10 @@ Planner can generate as well a test based on the testing tags of the package tha
 In addition to the test generation, Planner is also responsible for test status management. The Planner is notified by Curator about the new status of a test plan. With this information, the Planner updates the test plan and test set status and checks if a new test is ready for execution.
 
 ![Test Plan Status Update](images/planner-test-plan-status-update-workflow.png)
+
+
+
+Optionally, in each of these operations are the fields "executionHost", "spName" and "policyId". 
+ - ExecutionHost: probes (containers) from a test can be deployed in another machine than the V&V's
+ - spName: SP where the service to be tested should be instantiated
+ - policyId: be able to test Policies using the V&V
