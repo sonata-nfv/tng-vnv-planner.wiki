@@ -7,6 +7,10 @@ VnV Planner exposes operations related with:
 * new package (Test/Service) uploaded notification
 * test-plan executions
 * test-set (group of test-plans) executions
+* optional parameters in test-plan-controller operations:
+    * executionHost
+    * spName
+    * policyId
 
 ![Planner Swagger](images/planner-swagger.png)
 
@@ -17,6 +21,9 @@ VnV Planner exposes operations related with:
 #### Test-Plan Operations
 
 ![Planner Swagger Test-Plan](images/planner-swagger-test-plan.png)
+
+##### Optional Parameters example 
+![Planner Swagger Test-Plan](images/planner-optional-parameters-example.png)
 
 #### Test-Set Operations
 

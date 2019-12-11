@@ -30,7 +30,7 @@ In addition to the test generation, Planner is also responsible for test status 
 
 
 
-Optionally, in each of these operations are the fields "executionHost", "spName" and "policyId". 
+Optionally, in each of the test-plan-controller operations are the fields "executionHost", "spName" and "policyId". 
  - ExecutionHost: probes (containers) from a test can be deployed in another machine than the V&V's
  - spName: SP where the service to be tested should be instantiated
  - policyId: be able to test Policies using the V&V
